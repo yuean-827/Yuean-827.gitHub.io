@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>同人二创产出中心 · 把喜欢变成作品</title>
+  <meta name="description" content="棋魂、叶罗丽、艺人三个脑洞基地的同人二创产出中心。">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%E2%9C%A8%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- 背景小星星装饰 -->
+  <div class="sky-decor" aria-hidden="true">
+    <span class="star s1">✦</span><span class="star s2">✧</span>
+    <span class="star s3">✦</span><span class="star s4">✧</span>
+    <span class="star s5">·</span><span class="star s6">✦</span>
+  </div>
+
+  <!-- ===== 顶部导航 ===== -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a class="brand" href="#top">
+        <span class="brand-mark">✿</span>
+        <span class="brand-text">同人二创产出中心</span>
+      </a>
+      <nav class="nav" id="mainNav">
+        <a href="#top" class="active">首页</a>
+        <a href="#hikaru">棋魂</a>
+        <a href="#yeloli">叶罗丽</a>
+        <a href="#idol">艺人</a>
+        <a href="#guestbook">留言板</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="展开菜单" aria-expanded="false">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== 首页欢迎区 ===== -->
+    <section id="top" class="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="kicker">✨ 欢迎来到我的同人小宇宙</p>
+          <h1>你好呀，我是 <span class="hl">迟</span> 👋</h1>
+          <p class="hero-desc">
+            从棋盘上的<strong class="c-hikaru">亮光</strong>，到沙漏里的<strong class="c-yeloli">时希</strong>，再到镜头前的<strong class="c-idol">纪李</strong>——<br>
+            那些让我心动的瞬间，都被我画成图、写成文、剪成片。<br>
+            这里是我的三个脑洞基地，随便逛，不用客气。
+          </p>
+          <p class="hero-note">📩 带「约稿」标记的产出为委托作品，其余为自发创作</p>
+          <div class="hero-actions">
+            <a href="#hikaru" class="btn btn-primary">看看作品 →</a>
+            <a href="#guestbook" class="btn btn-soft">给我留言 💌</a>
+          </div>
+          <div class="stats">
+            <div class="stat"><strong id="statWorks">0</strong><span>件作品</span></div>
+            <div class="stat"><strong>3</strong><span>个脑洞基地</span></div>
+            <div class="stat"><strong>∞</strong><span>份热爱</span></div>
+          </div>
+        </div>
+        <div class="hero-art">
+          <div class="art-frame">
+            <img src="images/avatar.jpg" alt="头像：透明包装里的玫瑰花">
+          </div>
+          <span class="art-spark art-spark-1">✦</span>
+          <span class="art-spark art-spark-2">✧</span>
+        </div>
+      </div>
+      <div class="hero-wave" aria-hidden="true"></div>
+    </section>
+
+    <!-- ===== 板块一：棋魂 ===== -->
+    <section id="hikaru" class="theme theme-hikaru">
+      <div class="container">
+        <div class="theme-head">
+          <div class="theme-icon">⚫⚪</div>
+          <div class="theme-text">
+            <p class="theme-kicker">基地 01</p>
+            <h2>棋魂 <span>Hikaru no Go</span></h2>
+            <p class="theme-desc">棋盘上的少年与千年幽灵，落子无悔。这里收着关于亮与光的小小碎片——有温良妹妹头，也有路上撞见劲敌的倒霉男孩。</p>
+          </div>
+        </div>
+
+        <div class="works-grid">
+          <article class="work-card">
+            <div class="cover">
+              <img src="images/hikaru-toya.jpg" alt="Q版塔矢亮" data-large="images/hikaru-toya.jpg">
+            </div>
+            <div class="body">
+              <span class="badge">Q版 · 插画</span>
+              <h3>温良妹妹头</h3>
+              <p>好像是温良妹妹头。</p>
+              <div class="tags"><span>#棋魂</span><span>#塔矢亮</span></div>
+              <p class="meta">📅 2026-12-01</p>
+            </div>
+          </article>
+          <article class="work-card">
+            <div class="cover">
+              <img src="images/hikaru-hikaru.jpg" alt="Q版进藤光" data-large="images/hikaru-hikaru.jpg">
+            </div>
+            <div class="body">
+              <span class="badge">Q版 · 插画</span>
+              <h3>路上的劲敌</h3>
+              <p>注意看这个男孩走在路上遇到了他的劲敌，这下男孩可惨了。</p>
+              <div class="tags"><span>#棋魂</span><span>#进藤光</span><span>#亮光</span></div>
+              <p class="meta">📅 2026-12-01</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 板块二：叶罗丽 · 时希 ===== -->
+    <section id="yeloli" class="theme theme-yeloli">
+      <div class="container">
+        <div class="theme-head">
+          <div class="theme-icon">🕰️</div>
+          <div class="theme-text">
+            <p class="theme-kicker">基地 02</p>
+            <h2>叶罗丽 · 时希 <span>Shi Xi</span></h2>
+            <p class="theme-desc">叶罗丽仙境的时间公主，以沙漏与时钟为伴。她在流逝与停驻之间，守护每一个珍贵的选择——这组「时笺」是我写给她的私心。</p>
+          </div>
+        </div>
+
+        <div class="works-grid">
+          <article class="work-card">
+            <div class="cover">
+              <img src="images/shixi-lineart.jpg" alt="时希线稿" data-large="images/shixi-lineart.jpg">
+            </div>
+            <div class="body">
+              <span class="badge">插画 · 线稿</span>
+              <h3>时笺 · 线稿</h3>
+              <p>以细密的线条勾勒时间公主的轮廓，皇冠与纱裙之间，藏着属于她的温柔秩序。</p>
+              <div class="tags"><span>#时希</span><span>#叶罗丽</span><span>#线稿</span></div>
+              <p class="meta">📅 2026-12-01</p>
+            </div>
+          </article>
+          <article class="work-card">
+            <div class="cover">
+              <img src="images/shixi-colored.jpg" alt="时希彩图" data-large="images/shixi-colored.jpg">
+            </div>
+            <div class="body">
+              <span class="badge">插画 · 上色</span>
+              <h3>时笺 · 上色</h3>
+              <p>暖金色齿轮与冷蓝裙摆交织，时间的重量，在她眼里轻轻落下。</p>
+              <div class="tags"><span>#时希</span><span>#时笺</span><span>#同人</span></div>
+              <p class="meta">📅 2026-12-01</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 板块三：艺人 ===== -->
+    <section id="idol" class="theme theme-idol">
+      <div class="container">
+        <div class="theme-head">
+          <div class="theme-icon">🌟</div>
+          <div class="theme-text">
+            <p class="theme-kicker">基地 03</p>
+            <h2>艺人 <span>Idol &amp; Star</span></h2>
+            <p class="theme-desc">把舞台上的光，藏进每一帧里。这里是关于纪李的动态收藏——按下播放键，让心动继续。</p>
+          </div>
+        </div>
+
+        <div class="works-grid">
+          <article class="work-card">
+            <div class="cover video-cover">
+              <video src="videos/jili-1.mp4#t=0.1" controls preload="metadata" playsinline></video>
+            </div>
+            <div class="body">
+              <span class="badge">视频 · 影像 01</span>
+              <h3>镜头里的光</h3>
+              <p>把舞台上的心动，留进这一段影像里。</p>
+              <div class="tags"><span>#纪李</span><span>#舞台</span><span>#影像</span></div>
+              <p class="meta">📅 2026-12-01</p>
+            </div>
+          </article>
+          <article class="work-card">
+            <div class="cover video-cover">
+              <video src="videos/jili-2.mp4#t=0.1" controls preload="metadata" playsinline></video>
+            </div>
+            <div class="body">
+              <span class="badge">视频 · 影像 02</span>
+              <h3>舞台侧记</h3>
+              <p>镜头再次对准他——那些没说出口的话，都在画面里。</p>
+              <div class="tags"><span>#纪李</span><span>#舞台</span><span>#收藏</span></div>
+              <p class="meta">📅 2026-12-01</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 留言板 ===== -->
+    <section id="guestbook" class="info-section guestbook">
+      <div class="container">
+        <div class="section-head center">
+          <p class="kicker">💌 留言板</p>
+          <h2>来聊两句吧</h2>
+          <p class="sub">喜欢哪个板块？想聊剧情、想约稿，都可以在这里留给我 💌</p>
+        </div>
+        <div class="guestbook-layout">
+          <div class="message-list" id="messageList">
+            <div class="message">
+              <div class="avatar">✿</div>
+              <div class="message-body">
+                <div class="message-top"><strong>迟</strong><span class="time">2026-12-01</span></div>
+                <p>欢迎来玩～ 关于亮光、时希和纪李，想聊什么都可以在这里留给我 💌</p>
+              </div>
+            </div>
+          </div>
+          <form class="guest-form" id="guestForm">
+            <input type="text" id="guestName" maxlength="20" placeholder="你的昵称" required>
+            <textarea id="guestText" rows="4" maxlength="300" placeholder="想说的话……" required></textarea>
+            <button type="submit" class="btn btn-primary">发送留言 ✨</button>
+            <p class="form-note">* 当前为本地演示版：留言只保存在你自己的浏览器里。若要公开可见，需接入后端或第三方评论服务。</p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 迟 · 同人二创产出中心 ✨</p>
+    <p class="disclaimer">本页为同人爱好者非商业个人展示，作品版权归原作者所有。</p>
+  </footer>
+
+  <!-- 图片放大预览 -->
+  <div class="lightbox" id="lightbox" hidden>
+    <button class="lightbox-close" id="lightboxClose" aria-label="关闭">✕</button>
+    <img id="lightboxImg" src="" alt="作品大图">
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
